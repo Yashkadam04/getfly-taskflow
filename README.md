@@ -150,5 +150,6 @@ http://localhost:5173
 
 ## Author
 
+Yash Kadam 
 Developed as a Full Stack Developer Internship assignment for Getfly Technologies.
 
